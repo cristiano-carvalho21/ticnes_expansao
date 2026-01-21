@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="verificarLogin(); listarPedidos();">
+
+<div class="top-nav">
+    <a href="index.html" class="nav-btn back">
+        ← Voltar para Cadastro
+    </a>
+</div>
+
+<div class="table-container">
+    <h2>Pedidos de Estágio</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Instituição</th>
+                <th>Curso</th>
+                <th>Classe</th>
+                <th>Localização</th>
+            </tr>
+        </thead>
+        <tbody id="tabela"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
